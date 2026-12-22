@@ -40,15 +40,7 @@
 
 ## ‏بازتولید و مقایسه با گزارش گروه
 
-‏طرح آزمایش از [گزارش باصری](https://github.com/Ho3einWave/ai-lab-g9-step6-baseri/blob/d7944c8edc4a2b4d7c50782e3c85c5be79c4b392/docs/evaluation_report.md) و برنامه و جدول ویژگی‌ها از [بستهٔ کد ویسه](https://github.com/Veiseh/ai-lab-g9-step6-veiseh/tree/99ade6deb81b1929127291f553dd7cfff46f6de1) گرفته شده‌اند. ورودی برنامه `data/processed/features_3s.csv` است. در این اجرا ویژگی‌ها از روی فایل‌های صوتی دوباره استخراج نشدند.
-
-‏برای تکرار آزمایش در ویندوز، فایل فشردهٔ داخل مخزن ویسه را استخراج کنید. در پوشه‌ای که شامل `src` و `data` است، دستورهای زیر را در پنجرهٔ فرمان اجرا کنید. نتیجه در پوشهٔ جداگانه ذخیره می‌شود تا خروجی قبلی گروه حفظ شود.
-
-```cmd
-python -m pip install -r requirements.txt
-set OPENBLAS_NUM_THREADS=1
-python src/evaluate_step6.py --output-dir reports/step6_rerun
-```
+‏طرح آزمایش از [گزارش باصری](https://github.com/Ho3einWave/ai-lab-g9-step6-baseri/blob/d7944c8edc4a2b4d7c50782e3c85c5be79c4b392/docs/evaluation_report.md) و برنامه و جدول ویژگی‌ها از [بستهٔ کد ویسه](https://github.com/Veiseh/ai-lab-g9-step6-veiseh/tree/99ade6deb81b1929127291f553dd7cfff46f6de1) گرفته شده‌اند.
 
 ‏دو اجرای کامل با پایتون `3.12.16`، کتابخانهٔ `NumPy 2.3.5` و `OpenBLAS 0.3.30` تک‌رشته‌ای، سه فایل خروجی یکسان دادند. جدول بالا یک مجموعهٔ ۹۰‌تایی را نشان می‌دهد. تکرار دوم فقط برای کنترل بازتولیدپذیری بود.
 
